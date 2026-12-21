@@ -27,3 +27,15 @@ dist-ssr
 *.backup
 *.bak
 *~
+
+# Local Worker cache
+.wrangler/
+.env
+
+# Local release files
+/output/
+
+# Local notes
+*.[mM][dD]
+*.[mM][dD][xX]
+*.markdown

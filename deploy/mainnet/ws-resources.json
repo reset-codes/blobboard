@@ -1,0 +1,10 @@
+{
+  "site_name": "Blobboard",
+  "object_id": "0x1343c5f6fbcb7d999059a17875929ac14614835b78b91fa3c8f2c150e3d60749",
+  "metadata": {
+    "description": "Explore Walrus storage, inspect blobs and sites, and track upcoming renewals.",
+    "link": "https://blobboard.wal.app",
+    "image_url": "https://blobboard.wal.app/share.png",
+    "project_url": "https://github.com/reset-codes/blobboard"
+  }
+}

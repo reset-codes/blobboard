@@ -1,0 +1,2653 @@
+{
+  "network": {
+    "sources": {
+      "storage": {
+        "time": 1797835588531,
+        "checkpoint": 358288681
+      },
+      "reservations": {
+        "time": 1797835588531,
+        "checkpoint": 358288681
+      },
+      "rates": {
+        "time": 1797835588531,
+        "checkpoint": 358288681
+      },
+      "committee": {
+        "time": 1797835588531,
+        "checkpoint": 358288681
+      },
+      "timing": {
+        "time": 1797835588531,
+        "checkpoint": 358288681
+      }
+    },
+    "capacity": 4000000000000000,
+    "used": 2308514675806624,
+    "version": 4,
+    "storageEpoch": 46,
+    "reservations": [
+      {
+        "epoch": 46,
+        "used": 2308514675806624
+      },
+      {
+        "epoch": 47,
+        "used": 2303686682972048
+      },
+      {
+        "epoch": 48,
+        "used": 2113546909837952
+      },
+      {
+        "epoch": 49,
+        "used": 1202922467565552
+      },
+      {
+        "epoch": 50,
+        "used": 1045450739068720
+      },
+      {
+        "epoch": 51,
+        "used": 901051751124048
+      },
+      {
+        "epoch": 52,
+        "used": 856791489787072
+      },
+      {
+        "epoch": 53,
+        "used": 814187550760720
+      },
+      {
+        "epoch": 54,
+        "used": 808793030492720
+      },
+      {
+        "epoch": 55,
+        "used": 804351387256720
+      },
+      {
+        "epoch": 56,
+        "used": 794285965970720
+      },
+      {
+        "epoch": 57,
+        "used": 769310075972720
+      },
+      {
+        "epoch": 58,
+        "used": 758055129926720
+      },
+      {
+        "epoch": 59,
+        "used": 755166180782480
+      },
+      {
+        "epoch": 60,
+        "used": 751863172752480
+      },
+      {
+        "epoch": 61,
+        "used": 746779924402480
+      },
+      {
+        "epoch": 62,
+        "used": 745710367296480
+      },
+      {
+        "epoch": 63,
+        "used": 745616969124480
+      },
+      {
+        "epoch": 64,
+        "used": 744669573890480
+      },
+      {
+        "epoch": 65,
+        "used": 741633645514480
+      },
+      {
+        "epoch": 66,
+        "used": 740459900442480
+      },
+      {
+        "epoch": 67,
+        "used": 739899448828480
+      },
+      {
+        "epoch": 68,
+        "used": 739745335616480
+      },
+      {
+        "epoch": 69,
+        "used": 739596956022480
+      },
+      {
+        "epoch": 70,
+        "used": 734791514838000
+      },
+      {
+        "epoch": 71,
+        "used": 731938869338000
+      },
+      {
+        "epoch": 72,
+        "used": 731787586182000
+      },
+      {
+        "epoch": 73,
+        "used": 731725330888000
+      },
+      {
+        "epoch": 74,
+        "used": 731659295546000
+      },
+      {
+        "epoch": 75,
+        "used": 731623994392000
+      },
+      {
+        "epoch": 76,
+        "used": 731575070026000
+      },
+      {
+        "epoch": 77,
+        "used": 649016105642000
+      },
+      {
+        "epoch": 78,
+        "used": 470040092846000
+      },
+      {
+        "epoch": 79,
+        "used": 233964932598000
+      },
+      {
+        "epoch": 80,
+        "used": 198851986978000
+      },
+      {
+        "epoch": 81,
+        "used": 193947472380000
+      },
+      {
+        "epoch": 82,
+        "used": 187926072956000
+      },
+      {
+        "epoch": 83,
+        "used": 182286081794000
+      },
+      {
+        "epoch": 84,
+        "used": 176665742210000
+      },
+      {
+        "epoch": 85,
+        "used": 170567567904000
+      },
+      {
+        "epoch": 86,
+        "used": 164751580834000
+      },
+      {
+        "epoch": 87,
+        "used": 159571031860000
+      },
+      {
+        "epoch": 88,
+        "used": 114629162438000
+      },
+      {
+        "epoch": 89,
+        "used": 73313584292000
+      },
+      {
+        "epoch": 90,
+        "used": 61622652200000
+      },
+      {
+        "epoch": 91,
+        "used": 49876950130000
+      },
+      {
+        "epoch": 92,
+        "used": 42063807616000
+      },
+      {
+        "epoch": 93,
+        "used": 37127427404000
+      },
+      {
+        "epoch": 94,
+        "used": 33817648206000
+      },
+      {
+        "epoch": 95,
+        "used": 33590427028000
+      },
+      {
+        "epoch": 96,
+        "used": 10006145074000
+      },
+      {
+        "epoch": 97,
+        "used": 3458718602000
+      },
+      {
+        "epoch": 98,
+        "used": 26621000000
+      }
+    ],
+    "storagePrice": 104592,
+    "writePrice": 190248,
+    "members": [
+      {
+        "id": "0x5cd6d5ec90f82f366c6a95825da71466ae61c407a0340b949fb5b2e6ad636d68",
+        "shards": 26,
+        "previous": 26
+      },
+      {
+        "id": "0xf11fef95c8c5a17c2cbc51c15483e38585cf996110b8d50b8e1957442dc736fd",
+        "shards": 26,
+        "previous": 26
+      },
+      {
+        "id": "0x82ff00c685e4946c9c2fc45e031af8eb3188ea74e9dafa494ee2bf50032a5851",
+        "shards": 25,
+        "previous": 25
+      },
+      {
+        "id": "0xb07ab3db6b190fe6e32e499e7c79499786174689ae835485c178da0e9a977180",
+        "shards": 25,
+        "previous": 25
+      },
+      {
+        "id": "0x136efbe7c65217b1eaa9eda246709be90baaf871562437921963439e21619d61",
+        "shards": 22,
+        "previous": 21
+      },
+      {
+        "id": "0x23bd98e815ce5d18aa3f0c33c26528b235a80ab07520df1e65801346635f41f5",
+        "shards": 22,
+        "previous": 22
+      },
+      {
+        "id": "0x248a6e1a20a83623179856ea69a38efcfd16cb7fdb5d5dba494adb98ac7f66bb",
+        "shards": 22,
+        "previous": 22
+      },
+      {
+        "id": "0x4eff55b548c313eeea2c5dc9d564f2f0afe7ea2d61deaa93abfc814d3882d234",
+        "shards": 22,
+        "previous": 22
+      },
+      {
+        "id": "0x54bbd7a6fa94be11ae18aa9ed41ce7f282d981fc73060c14f69b0a35ce70f5ea",
+        "shards": 22,
+        "previous": 22
+      },
+      {
+        "id": "0x555f07999a9b95af4750c530e2a77c4733055975438ce627857ee75134320b3c",
+        "shards": 22,
+        "previous": 22
+      },
+      {
+        "id": "0x61d5598a35e198e6cafac7eb808191da3742a2a1789716ab89a68a1f934ee5c6",
+        "shards": 22,
+        "previous": 22
+      },
+      {
+        "id": "0x7c09670cbf67f4a9213177364c6b70bac7922d21affd0ea88450270c43d3587a",
+        "shards": 22,
+        "previous": 22
+      },
+      {
+        "id": "0x03b1a2e1823d0cbca5707ecc9bda0abbf24f9a2631a3943fd84471dc34c2c50d",
+        "shards": 21,
+        "previous": 21
+      },
+      {
+        "id": "0x0542cda03775760882b467f9c1700ce6d315a27df247b84f63b3e73f8c08fbaf",
+        "shards": 21,
+        "previous": 21
+      },
+      {
+        "id": "0x7334ae0de320a770207e485c88b2321017272ffddfbab41a8637351f49f00cfd",
+        "shards": 21,
+        "previous": 21
+      },
+      {
+        "id": "0x7d09a4a479c15e5bb94dade69742093e38ccc60b1d9753e63a28d8d2559069b8",
+        "shards": 21,
+        "previous": 21
+      },
+      {
+        "id": "0xef88de0befe8147a663167440e6a90b2e739fe4407a2cc76d2de9759dc160fb7",
+        "shards": 21,
+        "previous": 21
+      },
+      {
+        "id": "0xfb391bff5958e4bece37d64a581b58b4290fa27a4fe0fba3a980b76466648e5f",
+        "shards": 19,
+        "previous": 19
+      },
+      {
+        "id": "0x1173be0a597b193938b392bf9a6cab78d09b7faccde2883683758b2d8dc21e30",
+        "shards": 14,
+        "previous": 14
+      },
+      {
+        "id": "0x67fd6f33aec6efb51edb7336809cc64061ac288062e0ce8f63cce1b90c310fc5",
+        "shards": 13,
+        "previous": 13
+      },
+      {
+        "id": "0xd9817019d85cb8b8206e22f7e47b783b4fd9148b500d3ee74e0a3ac3c124b08d",
+        "shards": 13,
+        "previous": 13
+      },
+      {
+        "id": "0x06a7c86d384c182e8ef54f0ef708eece09eb998bc35e1f8b1748c85b2c2e5fa5",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x0c86e9b7b48ede6c487a7a2ba5fb37cbfe86e9d022afb7448b0de9f45eea1bdd",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x16b9dfeba2905db89bfbc5f6b17404f8b05d52ee4ab314377d6f2519c2b15cbd",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x3618bd515c0e269d124ae585198f61151d62dba153648d0497b5fec0d8ddcaea",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x369dffd0f06f65a642f0ae7b040bc7dc630caeb0c913e8703d2b872f5fc72e29",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x5944485e8c421fcb54216854b746693bd2af49d9270277f015f1daa56fec8004",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x5baf6d9035937b46dbc93ebcbf4318145f90d0ae2e03764af1c3fb24d5e185b5",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x610e4dafe91d26f03b149b2b5bd7f5aa15ff1da6036c13517f078b67096a1547",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x68b5e5d017ba487fc696d62faf9ecc16c48f672b41fd2c3324d2d692973a975c",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x6e4e75fd6ee601d111a4482d7e50d5a82a680342bdd48052ccc1befdb715c334",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x74dcf164fbd910f4e577478ad08042f7f165108bc1ca89a735a9569fcb73a901",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x7d197b4fa2728b1800f824bbeec9724eeba459e25b935abbcd9817e56ffb7e6a",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x7eab5f4d124ffadb718633fcfe3639f94fead14cf0a40f4f681d60d1a9dededd",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x8b1f6debe37d73ce8f8a6ed32aa13bcbdc4ff3d5e196dd12dea0aafa0cc5b4b0",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x9a56292b1246e836a516dc1486c47f45a420e07ea3293f817acc899c65f26a99",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x9b41da4295d9fd4f3bcf1dd0ce26374e0fa283ef8a416234e8ed41a3f991c171",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0xabc005d24d056db21494aa3e900511a85216d0399a048d2691072a30654bbee9",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0xb588f79beb6a36d3c2c21bd68c84b447f7e17449e88d9db524fdf9aef193e89b",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0xb7179aec72e59167229d0e5598106494ed059117364fc5b85deaa263d102c64d",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0xcc0c964559de11f578bb9ca6ed885d2bc36764531519a57eb0675d1ce8789db6",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0xcefc97dab7d38e16bd740a285eb3d733482b8ba68d2095b5ca80c678f62285a0",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0xefebc18e4d76c027603b0bc9f4c3625c4c4a5bd0d7d5229ca9c5eecead7ce8fb",
+        "shards": 12,
+        "previous": 12
+      },
+      {
+        "id": "0x7b3ba6de2ae58283f60d5b8dc04bb9e90e4796b3b2e0dea75569f491275242e7",
+        "shards": 11,
+        "previous": 11
+      },
+      {
+        "id": "0xd5234930120d6edce8b7af72a22517b3ff25994a3b328390a8f832d0b4250c9d",
+        "shards": 11,
+        "previous": 11
+      },
+      {
+        "id": "0x1c0a00e9bb4b8087c7ae7f49de7e2810d62f86515d57b47c2652b9fa4f8bee99",
+        "shards": 8,
+        "previous": 8
+      },
+      {
+        "id": "0xa9351a41439ec5424935354fd511dc8b263ed225450edeb90811687ab82b9a04",
+        "shards": 8,
+        "previous": 8
+      },
+      {
+        "id": "0x0db16ea0fcc2ff37a76ceb249ce4a91b6c5426b965f922c6eb1bcf351a861432",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0x250762b364a3f3602294b5b9bbb34c13cb6809c7da3a3cadb4c4e88477141951",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0x4028e95bf71fc7e4792b89a083aa6c89455657e56fdebb74d0e396f1ef5ebf1b",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0x52713958fda2a9b3498f7d68b1e00d6b427dec8afe8f093daffcc2204750c6b2",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0x60e667d1fb3bda30811339f253c485024bcff82284856322d0be73020aa4038b",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0x6ab4f61a413c15606e7ffb018d2b11745bd83817f8c22e7ab1d44850715353ac",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0x7498e0a0991361dc0bcb40014ac3561bdc01adac6f6c360f460abcbcd7fbb288",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0xa76eec79c4ef398f5562b3d2c2487098b6a286e3f88c291c7dec04b67e43c69e",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0xad45ce72b5c8141d940450aa00ef6baf897d1f99fbbe2bdb9707d379b7b39f89",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0xd64e79e11aeca8dc56b7475671ea99009cf3934a911de6066d456ae09f2bfe9c",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0xee67a9101422688d6afbd46d498328206bff1d44055d28b5628398a5d364ec0e",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0xf1825a12a8dfa4b5cb598ede568fae7ec3765723ff0631261547c1060481b21a",
+        "shards": 7,
+        "previous": 7
+      },
+      {
+        "id": "0x4896289002f0fac3fa4718ceb48dfff827ac414ef41361903074a716b94c8ad8",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x5df8e29a32e475942ed31b2235955a89ddce8424be76d96f77310e7e256a5a08",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x622b551720496902747c81a81dddd0f75fd9fa30800de3e3f65ba553b3bbfd5d",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x6280d1bc7f9909b1144cc408a602ed693905a98aa4aa169b6dbd669d12d481f9",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x72526f0deac44a5b0abfaeda12da7570d38814abf2ba0f92676c1a50aae18807",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x7716b71bb107882d7625e488ce4685be5d9092216c9ccf45b886ded67636cae1",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x7b50243c1771d2ca80c9a3b02ded016a33ec392864facb8656ffc03c96c69347",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x7c629e53773426f02b37d29a4817302343a8a2239c5c674e4b39d34abcc0743c",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x8b107e4443cabe0af981d55da4dcb0ea336530e0bc023717ebb5d0eeddb6c5d3",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0xae0603aebaf03e2dc64f372916f02cabaf23e5a57a56316ea90455ec41084c19",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0xbf50bcd0befb824f2066cf9b73a20a8e328ae411c816b0b425453c82c0e7ff9c",
+        "shards": 6,
+        "previous": 7
+      },
+      {
+        "id": "0xe2b5df873dbcddfea64dcd16f0b581e3b9893becf991649dacc9541895c898cb",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0xeba0781d0568135bec544fe65a6dd1dfcf933200cf37c5d5cbb18ce9d86cc100",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0xfab702c995a525f5af228529451428d4356c814ffc33e3e74805fd5764aa5d5c",
+        "shards": 6,
+        "previous": 6
+      },
+      {
+        "id": "0x69c4793731a971d5652e99cc34e9714e6ebb7a29576ac4469d13acdc722a0f15",
+        "shards": 5,
+        "previous": 5
+      },
+      {
+        "id": "0xbb94b3fed2374472b3ca80262bfc2ce04ed113b1ee6960518ef823c7ae5b496f",
+        "shards": 5,
+        "previous": 5
+      },
+      {
+        "id": "0xbce7970bd38759cc55e0264e7eb60323cdb142af71eb367cbe566fc88a8c9a9c",
+        "shards": 5,
+        "previous": 5
+      },
+      {
+        "id": "0xe5cc25058895aeb7024ff044c17f4939f34f5c4df36744af1aae34e28a0510b5",
+        "shards": 5,
+        "previous": 5
+      },
+      {
+        "id": "0x28ba8193c22608c32aa21b1dcd732a6a926831e3c074a482e1c139005bec0c8a",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x298868c0219260012465c21933a552a776e5cb188113db209cf30d2d9228c176",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x4409ec5a149745d73a285d2a4f5f39a0e8bc4ca83ebf679855fdb508359bfa36",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x4ca61e030989eab0b5ea000d739a2aa20ece32fe8524d4ae7538eaa01003d59b",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x5cbfc1e77fa59ce39a7351c825abd2d0270b6628cc82e2d5a385de571c99c9bd",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x5f2665373d5f9350fdd11010174c543e61833dd2a6b43a2b1c3ac346a09a75ef",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x818c71a43853666a6a83894cd176ab3123bf284bfe0c750c3367697304da6e4f",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x906ce7797deeb617dff315d44b234b7726a0bbdc7a50f7666aa6b6410765e65b",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x929f9d267194955b5b0513fad2b4da850a912cd3aaf42f12726b600a69baf526",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x95281ab49ebe717f7d2aeca9f595a587aa6adf9208ebc68b5b8c40195a941333",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x978522d9eb6577abf8302fd513cacf7734a0aa3e1dfbc0f92fbb12f15c8b78ea",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0x99ac55e31c121b9da1ede61a093be742d65e8fb53c0bff9bc0a2b8543d5ef5e6",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0xa69906f52aea775862150e2a576ce29d190491f7e069e67a83c2ea0af3f80a05",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0xad8e48297749fe65cb910268a0b9a997f6690cc1311ad17aba6b4894d38cc78a",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0xc4097968d210a86eceeafe180057d932f4f3fc6d0262f1a15f9a19f0dc906a5b",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0xc6b8acfd21cfbb2193ae76e54e91dbbdd1e47a9d5fa00b459ab673a0c86c743f",
+        "shards": 4,
+        "previous": 4
+      },
+      {
+        "id": "0xd2100cac83da24ecb2b5018fd3663bdcdac2484b8fbe61b8663036c18f1dff82",
+        "shards": 4,
+        "previous": 4
+      }
+    ],
+    "nodes": 94,
+    "shards": 1000,
+    "epoch": 46,
+    "start": 1797347529373,
+    "duration": 1209600000,
+    "timestamp": 1797835588531,
+    "checkpoint": 358288681
+  },
+  "history": [
+    {
+      "checkpoint": 321480000,
+      "time": 1789155530863,
+      "used": 2197457070560000,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 83190,
+      "writePrice": 151255
+    },
+    {
+      "checkpoint": 321840000,
+      "time": 1789235400809,
+      "used": 2198509145456896,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 83096,
+      "writePrice": 151083
+    },
+    {
+      "checkpoint": 322200000,
+      "time": 1789314800725,
+      "used": 2199352849499504,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 83096,
+      "writePrice": 151083
+    },
+    {
+      "checkpoint": 322560000,
+      "time": 1789394654187,
+      "used": 2200223299455168,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 82755,
+      "writePrice": 150066
+    },
+    {
+      "checkpoint": 322920000,
+      "time": 1789474246268,
+      "used": 2200954144963408,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 82755,
+      "writePrice": 150066
+    },
+    {
+      "checkpoint": 323280000,
+      "time": 1789554393543,
+      "used": 2202251045682768,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 82925,
+      "writePrice": 150463
+    },
+    {
+      "checkpoint": 323640000,
+      "time": 1789635104235,
+      "used": 2207335884593856,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 83066,
+      "writePrice": 150982
+    },
+    {
+      "checkpoint": 324000000,
+      "time": 1789718970627,
+      "used": 2216751711741200,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 83066,
+      "writePrice": 150982
+    },
+    {
+      "checkpoint": 324360000,
+      "time": 1789799982763,
+      "used": 2222878256327840,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 74558,
+      "writePrice": 135457
+    },
+    {
+      "checkpoint": 324720000,
+      "time": 1789880224092,
+      "used": 2224150784198752,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 67081,
+      "writePrice": 121952
+    },
+    {
+      "checkpoint": 325080000,
+      "time": 1789961769414,
+      "used": 2232263936147328,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 67081,
+      "writePrice": 121952
+    },
+    {
+      "checkpoint": 325440000,
+      "time": 1790044036854,
+      "used": 2242167864148272,
+      "capacity": 4000000000000000,
+      "epoch": 39,
+      "storagePrice": 66988,
+      "writePrice": 121797
+    },
+    {
+      "checkpoint": 325800000,
+      "time": 1790127250341,
+      "used": 2244925378337616,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 66968,
+      "writePrice": 121600
+    },
+    {
+      "checkpoint": 326160000,
+      "time": 1790208824329,
+      "used": 2246486199213344,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 66968,
+      "writePrice": 121600
+    },
+    {
+      "checkpoint": 326520000,
+      "time": 1790290408241,
+      "used": 2250051735833632,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 67010,
+      "writePrice": 121755
+    },
+    {
+      "checkpoint": 326880000,
+      "time": 1790371531583,
+      "used": 2251426879160208,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 60101,
+      "writePrice": 109274
+    },
+    {
+      "checkpoint": 327240000,
+      "time": 1790451832825,
+      "used": 2252214361636208,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 60101,
+      "writePrice": 109257
+    },
+    {
+      "checkpoint": 327600000,
+      "time": 1790532630256,
+      "used": 2253421567618992,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 60101,
+      "writePrice": 109257
+    },
+    {
+      "checkpoint": 327960000,
+      "time": 1790613860554,
+      "used": 2254912814068592,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 63557,
+      "writePrice": 110395
+    },
+    {
+      "checkpoint": 328320000,
+      "time": 1790694729138,
+      "used": 2256106440146752,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 66450,
+      "writePrice": 120456
+    },
+    {
+      "checkpoint": 328680000,
+      "time": 1790775047209,
+      "used": 2257025338488512,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 66450,
+      "writePrice": 120456
+    },
+    {
+      "checkpoint": 329040000,
+      "time": 1790856164006,
+      "used": 2258300346636992,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 66450,
+      "writePrice": 120456
+    },
+    {
+      "checkpoint": 329400000,
+      "time": 1790938173349,
+      "used": 2259903390327568,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 66450,
+      "writePrice": 120456
+    },
+    {
+      "checkpoint": 329760000,
+      "time": 1791022029507,
+      "used": 2260942251479568,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 66450,
+      "writePrice": 120456
+    },
+    {
+      "checkpoint": 330120000,
+      "time": 1791105395779,
+      "used": 2262463024551568,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 66450,
+      "writePrice": 120456
+    },
+    {
+      "checkpoint": 330480000,
+      "time": 1791187534167,
+      "used": 2263491128139072,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 64706,
+      "writePrice": 115828
+    },
+    {
+      "checkpoint": 330840000,
+      "time": 1791268645385,
+      "used": 2264297535790176,
+      "capacity": 4000000000000000,
+      "epoch": 40,
+      "storagePrice": 63584,
+      "writePrice": 109695
+    },
+    {
+      "checkpoint": 331200000,
+      "time": 1791350295995,
+      "used": 2261156316231680,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 59752,
+      "writePrice": 108599
+    },
+    {
+      "checkpoint": 331560000,
+      "time": 1791434839975,
+      "used": 2262278952259040,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 59752,
+      "writePrice": 108599
+    },
+    {
+      "checkpoint": 331920000,
+      "time": 1791519049806,
+      "used": 2271021036108912,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 65925,
+      "writePrice": 119761
+    },
+    {
+      "checkpoint": 332280000,
+      "time": 1791600945284,
+      "used": 2280760020627520,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 65925,
+      "writePrice": 119761
+    },
+    {
+      "checkpoint": 332640000,
+      "time": 1791683361609,
+      "used": 2289129737572720,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 58590,
+      "writePrice": 104854
+    },
+    {
+      "checkpoint": 333000000,
+      "time": 1791766648613,
+      "used": 2289802649678192,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 58561,
+      "writePrice": 104854
+    },
+    {
+      "checkpoint": 333360000,
+      "time": 1791850261724,
+      "used": 2294290572949824,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 63036,
+      "writePrice": 114596
+    },
+    {
+      "checkpoint": 333720000,
+      "time": 1791934625521,
+      "used": 2299088523982272,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 58561,
+      "writePrice": 104535
+    },
+    {
+      "checkpoint": 334080000,
+      "time": 1792018852310,
+      "used": 2303785339032752,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 36429,
+      "writePrice": 66149
+    },
+    {
+      "checkpoint": 334440000,
+      "time": 1792103670593,
+      "used": 2308118493504016,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 41048,
+      "writePrice": 74585
+    },
+    {
+      "checkpoint": 334800000,
+      "time": 1792188907127,
+      "used": 2313062444329184,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 47116,
+      "writePrice": 85568
+    },
+    {
+      "checkpoint": 335160000,
+      "time": 1792273685928,
+      "used": 2318397492554816,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 51868,
+      "writePrice": 94184
+    },
+    {
+      "checkpoint": 335520000,
+      "time": 1792358830715,
+      "used": 2321314615894176,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 57321,
+      "writePrice": 104135
+    },
+    {
+      "checkpoint": 335880000,
+      "time": 1792443691252,
+      "used": 2322388333109952,
+      "capacity": 4000000000000000,
+      "epoch": 41,
+      "storagePrice": 57321,
+      "writePrice": 104135
+    },
+    {
+      "checkpoint": 336240000,
+      "time": 1792528708756,
+      "used": 2318207901734064,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 57321,
+      "writePrice": 104135
+    },
+    {
+      "checkpoint": 336600000,
+      "time": 1792614175682,
+      "used": 2319160520814928,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 57321,
+      "writePrice": 104135
+    },
+    {
+      "checkpoint": 336960000,
+      "time": 1792700046289,
+      "used": 2319996575341936,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 57321,
+      "writePrice": 104135
+    },
+    {
+      "checkpoint": 337320000,
+      "time": 1792782857415,
+      "used": 2320800182050848,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 57374,
+      "writePrice": 104294
+    },
+    {
+      "checkpoint": 337680000,
+      "time": 1792866618084,
+      "used": 2321737130864640,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 63383,
+      "writePrice": 115029
+    },
+    {
+      "checkpoint": 338040000,
+      "time": 1792951271392,
+      "used": 2322646524586832,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 63489,
+      "writePrice": 115324
+    },
+    {
+      "checkpoint": 338400000,
+      "time": 1793035428432,
+      "used": 2323353252076560,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 63489,
+      "writePrice": 115344
+    },
+    {
+      "checkpoint": 338760000,
+      "time": 1793121041027,
+      "used": 2324146354656368,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 63531,
+      "writePrice": 115434
+    },
+    {
+      "checkpoint": 339120000,
+      "time": 1793206423865,
+      "used": 2325047087895600,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 63531,
+      "writePrice": 115434
+    },
+    {
+      "checkpoint": 339480000,
+      "time": 1793292318624,
+      "used": 2325784674413424,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 66804,
+      "writePrice": 116834
+    },
+    {
+      "checkpoint": 339840000,
+      "time": 1793378762313,
+      "used": 2326651146206496,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 70700,
+      "writePrice": 128518
+    },
+    {
+      "checkpoint": 340200000,
+      "time": 1793465737278,
+      "used": 2327304278858496,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 70753,
+      "writePrice": 128544
+    },
+    {
+      "checkpoint": 340560000,
+      "time": 1793552897119,
+      "used": 2327979554926496,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 70863,
+      "writePrice": 128641
+    },
+    {
+      "checkpoint": 340920000,
+      "time": 1793640021723,
+      "used": 2328723139932880,
+      "capacity": 4000000000000000,
+      "epoch": 42,
+      "storagePrice": 75555,
+      "writePrice": 137360
+    },
+    {
+      "checkpoint": 341280000,
+      "time": 1793727764099,
+      "used": 2326049102500944,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 77799,
+      "writePrice": 140049
+    },
+    {
+      "checkpoint": 341640000,
+      "time": 1793815390951,
+      "used": 2326776914282096,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 77799,
+      "writePrice": 140049
+    },
+    {
+      "checkpoint": 342000000,
+      "time": 1793902620320,
+      "used": 2327541695652240,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 78215,
+      "writePrice": 141594
+    },
+    {
+      "checkpoint": 342360000,
+      "time": 1793988703341,
+      "used": 2328275302318752,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 77799,
+      "writePrice": 141063
+    },
+    {
+      "checkpoint": 342720000,
+      "time": 1794073996723,
+      "used": 2328962611488160,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 77799,
+      "writePrice": 141063
+    },
+    {
+      "checkpoint": 343080000,
+      "time": 1794160660445,
+      "used": 2329730711036736,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 77799,
+      "writePrice": 141063
+    },
+    {
+      "checkpoint": 343440000,
+      "time": 1794247162389,
+      "used": 2330751648053168,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 78348,
+      "writePrice": 142446
+    },
+    {
+      "checkpoint": 343800000,
+      "time": 1794334489915,
+      "used": 2332096076489456,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 78348,
+      "writePrice": 142446
+    },
+    {
+      "checkpoint": 344160000,
+      "time": 1794421891264,
+      "used": 2334158014343632,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 78348,
+      "writePrice": 142446
+    },
+    {
+      "checkpoint": 344520000,
+      "time": 1794508879621,
+      "used": 2335598507898624,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 78958,
+      "writePrice": 143193
+    },
+    {
+      "checkpoint": 344880000,
+      "time": 1794596529335,
+      "used": 2336342770898144,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 83182,
+      "writePrice": 150470
+    },
+    {
+      "checkpoint": 345240000,
+      "time": 1794683997171,
+      "used": 2336859734639008,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 86187,
+      "writePrice": 155857
+    },
+    {
+      "checkpoint": 345600000,
+      "time": 1794771543007,
+      "used": 2337364234058016,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 345960000,
+      "time": 1794858393460,
+      "used": 2337886541217824,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 346140000,
+      "time": 1794902090346,
+      "used": 2338119394580112,
+      "capacity": 4000000000000000,
+      "epoch": 43,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 346320000,
+      "time": 1794945508848,
+      "used": 2335117088705936,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 346500000,
+      "time": 1794989103630,
+      "used": 2335436731356144,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 346680000,
+      "time": 1795032774659,
+      "used": 2335754391469616,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 346860000,
+      "time": 1795076263084,
+      "used": 2336035222471872,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 347040000,
+      "time": 1795119821853,
+      "used": 2336337047618032,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 347220000,
+      "time": 1795163281640,
+      "used": 2336597341160624,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 94706,
+      "writePrice": 172183
+    },
+    {
+      "checkpoint": 347400000,
+      "time": 1795206646141,
+      "used": 2336883056627248,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 96408,
+      "writePrice": 174806
+    },
+    {
+      "checkpoint": 347580000,
+      "time": 1795250339991,
+      "used": 2337099282517616,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 104764,
+      "writePrice": 190719
+    },
+    {
+      "checkpoint": 347760000,
+      "time": 1795294586817,
+      "used": 2337333639529600,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 104764,
+      "writePrice": 190719
+    },
+    {
+      "checkpoint": 347940000,
+      "time": 1795338432084,
+      "used": 2337468764335888,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 104764,
+      "writePrice": 190719
+    },
+    {
+      "checkpoint": 348120000,
+      "time": 1795382191066,
+      "used": 2337612531379888,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 104764,
+      "writePrice": 190719
+    },
+    {
+      "checkpoint": 348300000,
+      "time": 1795425840950,
+      "used": 2337830047810880,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 104764,
+      "writePrice": 190719
+    },
+    {
+      "checkpoint": 348480000,
+      "time": 1795469510546,
+      "used": 2337976396654880,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 95749,
+      "writePrice": 172787
+    },
+    {
+      "checkpoint": 348660000,
+      "time": 1795513125542,
+      "used": 2338383009522608,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 99624,
+      "writePrice": 174344
+    },
+    {
+      "checkpoint": 348840000,
+      "time": 1795556858337,
+      "used": 2339125632616608,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 349020000,
+      "time": 1795600660438,
+      "used": 2339873382296896,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 349200000,
+      "time": 1795644449717,
+      "used": 2341521747370896,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102928,
+      "writePrice": 187153
+    },
+    {
+      "checkpoint": 349380000,
+      "time": 1795688175219,
+      "used": 2343531193733184,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102928,
+      "writePrice": 187153
+    },
+    {
+      "checkpoint": 349560000,
+      "time": 1795731859717,
+      "used": 2346694042591760,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102916,
+      "writePrice": 187119
+    },
+    {
+      "checkpoint": 349740000,
+      "time": 1795775465733,
+      "used": 2349458282480912,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102452,
+      "writePrice": 186275
+    },
+    {
+      "checkpoint": 349920000,
+      "time": 1795819142201,
+      "used": 2353425199135904,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102174,
+      "writePrice": 185770
+    },
+    {
+      "checkpoint": 350100000,
+      "time": 1795862700035,
+      "used": 2357906640928112,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102174,
+      "writePrice": 185770
+    },
+    {
+      "checkpoint": 350280000,
+      "time": 1795906368775,
+      "used": 2362430488738992,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102174,
+      "writePrice": 185770
+    },
+    {
+      "checkpoint": 350460000,
+      "time": 1795950084689,
+      "used": 2366604594067904,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 350640000,
+      "time": 1795993819787,
+      "used": 2369869478721904,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 350820000,
+      "time": 1796037358056,
+      "used": 2372893524146480,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 351000000,
+      "time": 1796080205282,
+      "used": 2378446418973056,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 351180000,
+      "time": 1796123903092,
+      "used": 2381569489111344,
+      "capacity": 4000000000000000,
+      "epoch": 44,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 351360000,
+      "time": 1796167421000,
+      "used": 2381000261645632,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 351540000,
+      "time": 1796210892716,
+      "used": 2382801935741632,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 351720000,
+      "time": 1796254574586,
+      "used": 2385255116154560,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 351900000,
+      "time": 1796298414154,
+      "used": 2387292925994848,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 352080000,
+      "time": 1796342103568,
+      "used": 2389447755449136,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 352260000,
+      "time": 1796383869222,
+      "used": 2391043051767136,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 102911,
+      "writePrice": 187110
+    },
+    {
+      "checkpoint": 352440000,
+      "time": 1796426215471,
+      "used": 2391595856001200,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116468,
+      "writePrice": 211760
+    },
+    {
+      "checkpoint": 352620000,
+      "time": 1796469305309,
+      "used": 2392056001069792,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116468,
+      "writePrice": 211760
+    },
+    {
+      "checkpoint": 352800000,
+      "time": 1796512534426,
+      "used": 2392609667684080,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116524,
+      "writePrice": 211861
+    },
+    {
+      "checkpoint": 352980000,
+      "time": 1796556440185,
+      "used": 2396218564548368,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116524,
+      "writePrice": 211861
+    },
+    {
+      "checkpoint": 353160000,
+      "time": 1796599037707,
+      "used": 2396885791586656,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116468,
+      "writePrice": 211760
+    },
+    {
+      "checkpoint": 353340000,
+      "time": 1796642896842,
+      "used": 2397400657328688,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116237,
+      "writePrice": 211419
+    },
+    {
+      "checkpoint": 353520000,
+      "time": 1796686702584,
+      "used": 2397920684473600,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116237,
+      "writePrice": 211419
+    },
+    {
+      "checkpoint": 353700000,
+      "time": 1796730671929,
+      "used": 2398397953662752,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116237,
+      "writePrice": 211419
+    },
+    {
+      "checkpoint": 353880000,
+      "time": 1796774265038,
+      "used": 2398928583392752,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116237,
+      "writePrice": 211419
+    },
+    {
+      "checkpoint": 354060000,
+      "time": 1796817945896,
+      "used": 2399183297896272,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116237,
+      "writePrice": 211419
+    },
+    {
+      "checkpoint": 354240000,
+      "time": 1796861062670,
+      "used": 2399375721802512,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 354420000,
+      "time": 1796904277490,
+      "used": 2399540594185088,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 354600000,
+      "time": 1796947608572,
+      "used": 2399708895763088,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 354780000,
+      "time": 1796991228730,
+      "used": 2399886604969008,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 354960000,
+      "time": 1797034290128,
+      "used": 2400086235001008,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355140000,
+      "time": 1797077456822,
+      "used": 2400220320541584,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355230000,
+      "time": 1797098101241,
+      "used": 2400274672599872,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355320000,
+      "time": 1797119107061,
+      "used": 2400340134569872,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355410000,
+      "time": 1797141011191,
+      "used": 2400415851721024,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355500000,
+      "time": 1797162789563,
+      "used": 2400487047011312,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355590000,
+      "time": 1797184477590,
+      "used": 2400547804131312,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355680000,
+      "time": 1797205513893,
+      "used": 2400600935811312,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355770000,
+      "time": 1797227382786,
+      "used": 2400717127061520,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355860000,
+      "time": 1797249156286,
+      "used": 2400932287529952,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 355950000,
+      "time": 1797270863497,
+      "used": 2401138639194560,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 356040000,
+      "time": 1797292746483,
+      "used": 2401305165201728,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 356130000,
+      "time": 1797314518856,
+      "used": 2401539765058000,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 356220000,
+      "time": 1797336245155,
+      "used": 2401803431566000,
+      "capacity": 4000000000000000,
+      "epoch": 45,
+      "storagePrice": 116435,
+      "writePrice": 211753
+    },
+    {
+      "checkpoint": 356310000,
+      "time": 1797358003892,
+      "used": 2303506341959136,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116435,
+      "writePrice": 211753
+    },
+    {
+      "checkpoint": 356400000,
+      "time": 1797379814284,
+      "used": 2303755373625136,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116435,
+      "writePrice": 211753
+    },
+    {
+      "checkpoint": 356490000,
+      "time": 1797401519548,
+      "used": 2304018409101760,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116435,
+      "writePrice": 211753
+    },
+    {
+      "checkpoint": 356580000,
+      "time": 1797423263575,
+      "used": 2304266278518336,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116435,
+      "writePrice": 211753
+    },
+    {
+      "checkpoint": 356670000,
+      "time": 1797445067139,
+      "used": 2304572266198336,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116674,
+      "writePrice": 212133
+    },
+    {
+      "checkpoint": 356760000,
+      "time": 1797466945397,
+      "used": 2304802559102624,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116674,
+      "writePrice": 212133
+    },
+    {
+      "checkpoint": 356850000,
+      "time": 1797488813107,
+      "used": 2305044541633168,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116674,
+      "writePrice": 212133
+    },
+    {
+      "checkpoint": 356940000,
+      "time": 1797510618841,
+      "used": 2305284333567744,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116674,
+      "writePrice": 212133
+    },
+    {
+      "checkpoint": 357030000,
+      "time": 1797532444641,
+      "used": 2305574659530320,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116418,
+      "writePrice": 211669
+    },
+    {
+      "checkpoint": 357120000,
+      "time": 1797554153963,
+      "used": 2305798428979184,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116418,
+      "writePrice": 211669
+    },
+    {
+      "checkpoint": 357210000,
+      "time": 1797575769919,
+      "used": 2306036150150752,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116418,
+      "writePrice": 211669
+    },
+    {
+      "checkpoint": 357300000,
+      "time": 1797597613977,
+      "used": 2306272200935664,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116418,
+      "writePrice": 211669
+    },
+    {
+      "checkpoint": 357390000,
+      "time": 1797619383188,
+      "used": 2306559080881664,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 357480000,
+      "time": 1797641082380,
+      "used": 2306776182246864,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 116356,
+      "writePrice": 211557
+    },
+    {
+      "checkpoint": 357570000,
+      "time": 1797662732149,
+      "used": 2306981924552928,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104804,
+      "writePrice": 190553
+    },
+    {
+      "checkpoint": 357660000,
+      "time": 1797684370408,
+      "used": 2307175244164336,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 357750000,
+      "time": 1797706083074,
+      "used": 2307419511916336,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 357840000,
+      "time": 1797727711549,
+      "used": 2307615299915216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 357870000,
+      "time": 1797734931472,
+      "used": 2307681649499216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 357900000,
+      "time": 1797742152522,
+      "used": 2307749815953216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 357930000,
+      "time": 1797749334317,
+      "used": 2307804627161216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 357960000,
+      "time": 1797756510267,
+      "used": 2307865291193216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 357990000,
+      "time": 1797763690529,
+      "used": 2307925459899216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358020000,
+      "time": 1797770897630,
+      "used": 2307987387193216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358050000,
+      "time": 1797778134156,
+      "used": 2308046367415216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358080000,
+      "time": 1797785367312,
+      "used": 2308108049551216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358110000,
+      "time": 1797792618183,
+      "used": 2308166904223216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358140000,
+      "time": 1797799851393,
+      "used": 2308219951125216,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358170000,
+      "time": 1797807048178,
+      "used": 2308275842479504,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358200000,
+      "time": 1797814284193,
+      "used": 2308336798106080,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358230000,
+      "time": 1797821507746,
+      "used": 2308392676179312,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    },
+    {
+      "checkpoint": 358260000,
+      "time": 1797828701650,
+      "used": 2308465137418624,
+      "capacity": 4000000000000000,
+      "epoch": 46,
+      "storagePrice": 104592,
+      "writePrice": 190248
+    }
+  ],
+  "operators": {
+    "0x5cd6d5ec90f82f366c6a95825da71466ae61c407a0340b949fb5b2e6ad636d68": "GlobalStake",
+    "0xf11fef95c8c5a17c2cbc51c15483e38585cf996110b8d50b8e1957442dc736fd": "Mysten Labs 0",
+    "0x82ff00c685e4946c9c2fc45e031af8eb3188ea74e9dafa494ee2bf50032a5851": "Mysten Labs 1",
+    "0xb07ab3db6b190fe6e32e499e7c79499786174689ae835485c178da0e9a977180": "Studio Mirai",
+    "0x136efbe7c65217b1eaa9eda246709be90baaf871562437921963439e21619d61": "Suicore",
+    "0x23bd98e815ce5d18aa3f0c33c26528b235a80ab07520df1e65801346635f41f5": "Nodes.Guru",
+    "0x248a6e1a20a83623179856ea69a38efcfd16cb7fdb5d5dba494adb98ac7f66bb": "Staketab",
+    "0x4eff55b548c313eeea2c5dc9d564f2f0afe7ea2d61deaa93abfc814d3882d234": "Suiftly|Mhax.io",
+    "0x54bbd7a6fa94be11ae18aa9ed41ce7f282d981fc73060c14f69b0a35ce70f5ea": "Brightlystake",
+    "0x555f07999a9b95af4750c530e2a77c4733055975438ce627857ee75134320b3c": "Natsai",
+    "0x61d5598a35e198e6cafac7eb808191da3742a2a1789716ab89a68a1f934ee5c6": "FP Validated",
+    "0x7c09670cbf67f4a9213177364c6b70bac7922d21affd0ea88450270c43d3587a": "Nodeinfra",
+    "0x03b1a2e1823d0cbca5707ecc9bda0abbf24f9a2631a3943fd84471dc34c2c50d": "Blockscope.net",
+    "0x0542cda03775760882b467f9c1700ce6d315a27df247b84f63b3e73f8c08fbaf": "Staking Defense League",
+    "0x7334ae0de320a770207e485c88b2321017272ffddfbab41a8637351f49f00cfd": "ProStaking",
+    "0x7d09a4a479c15e5bb94dade69742093e38ccc60b1d9753e63a28d8d2559069b8": "Redundex",
+    "0xef88de0befe8147a663167440e6a90b2e739fe4407a2cc76d2de9759dc160fb7": "TrustedPoint",
+    "0xfb391bff5958e4bece37d64a581b58b4290fa27a4fe0fba3a980b76466648e5f": "Nami Cloud",
+    "0x1173be0a597b193938b392bf9a6cab78d09b7faccde2883683758b2d8dc21e30": "Rillor",
+    "0x67fd6f33aec6efb51edb7336809cc64061ac288062e0ce8f63cce1b90c310fc5": "n1stake",
+    "0xd9817019d85cb8b8206e22f7e47b783b4fd9148b500d3ee74e0a3ac3c124b08d": "TradePort",
+    "0x06a7c86d384c182e8ef54f0ef708eece09eb998bc35e1f8b1748c85b2c2e5fa5": "STAKEME",
+    "0x0c86e9b7b48ede6c487a7a2ba5fb37cbfe86e9d022afb7448b0de9f45eea1bdd": "Chainflow",
+    "0x16b9dfeba2905db89bfbc5f6b17404f8b05d52ee4ab314377d6f2519c2b15cbd": "Ruby Nodes",
+    "0x3618bd515c0e269d124ae585198f61151d62dba153648d0497b5fec0d8ddcaea": "BlockPI",
+    "0x369dffd0f06f65a642f0ae7b040bc7dc630caeb0c913e8703d2b872f5fc72e29": "Staking4All",
+    "0x5944485e8c421fcb54216854b746693bd2af49d9270277f015f1daa56fec8004": "H2O Nodes",
+    "0x5baf6d9035937b46dbc93ebcbf4318145f90d0ae2e03764af1c3fb24d5e185b5": "Stakely",
+    "0x610e4dafe91d26f03b149b2b5bd7f5aa15ff1da6036c13517f078b67096a1547": "DAIC INFRA (Coinage x DAIC)",
+    "0x68b5e5d017ba487fc696d62faf9ecc16c48f672b41fd2c3324d2d692973a975c": "Stakin by The Tie",
+    "0x6e4e75fd6ee601d111a4482d7e50d5a82a680342bdd48052ccc1befdb715c334": "LuckyResearch Labs",
+    "0x74dcf164fbd910f4e577478ad08042f7f165108bc1ca89a735a9569fcb73a901": "Stardust Staking",
+    "0x7d197b4fa2728b1800f824bbeec9724eeba459e25b935abbcd9817e56ffb7e6a": "ContributionDAO",
+    "0x7eab5f4d124ffadb718633fcfe3639f94fead14cf0a40f4f681d60d1a9dededd": "Obelisk",
+    "0x8b1f6debe37d73ce8f8a6ed32aa13bcbdc4ff3d5e196dd12dea0aafa0cc5b4b0": "Imperator.co",
+    "0x9a56292b1246e836a516dc1486c47f45a420e07ea3293f817acc899c65f26a99": "Stake Engine",
+    "0x9b41da4295d9fd4f3bcf1dd0ce26374e0fa283ef8a416234e8ed41a3f991c171": "ChainodeTech",
+    "0xabc005d24d056db21494aa3e900511a85216d0399a048d2691072a30654bbee9": "Graphyte Labs",
+    "0xb588f79beb6a36d3c2c21bd68c84b447f7e17449e88d9db524fdf9aef193e89b": "node101",
+    "0xb7179aec72e59167229d0e5598106494ed059117364fc5b85deaa263d102c64d": "P-OPS Team",
+    "0xcc0c964559de11f578bb9ca6ed885d2bc36764531519a57eb0675d1ce8789db6": "Overclock",
+    "0xcefc97dab7d38e16bd740a285eb3d733482b8ba68d2095b5ca80c678f62285a0": "Talentum",
+    "0xefebc18e4d76c027603b0bc9f4c3625c4c4a5bd0d7d5229ca9c5eecead7ce8fb": "hoh.zone",
+    "0x7b3ba6de2ae58283f60d5b8dc04bb9e90e4796b3b2e0dea75569f491275242e7": "Nansen",
+    "0xd5234930120d6edce8b7af72a22517b3ff25994a3b328390a8f832d0b4250c9d": "CosmicValidator",
+    "0x1c0a00e9bb4b8087c7ae7f49de7e2810d62f86515d57b47c2652b9fa4f8bee99": "Aftermath",
+    "0xa9351a41439ec5424935354fd511dc8b263ed225450edeb90811687ab82b9a04": "Cetus",
+    "0x0db16ea0fcc2ff37a76ceb249ce4a91b6c5426b965f922c6eb1bcf351a861432": "Republic",
+    "0x250762b364a3f3602294b5b9bbb34c13cb6809c7da3a3cadb4c4e88477141951": "DELIGHT",
+    "0x4028e95bf71fc7e4792b89a083aa6c89455657e56fdebb74d0e396f1ef5ebf1b": "LithiumDigital",
+    "0x52713958fda2a9b3498f7d68b1e00d6b427dec8afe8f093daffcc2204750c6b2": "Triton_One",
+    "0x60e667d1fb3bda30811339f253c485024bcff82284856322d0be73020aa4038b": "StakeCapital",
+    "0x6ab4f61a413c15606e7ffb018d2b11745bd83817f8c22e7ab1d44850715353ac": "Chainbase Staking",
+    "0x7498e0a0991361dc0bcb40014ac3561bdc01adac6f6c360f460abcbcd7fbb288": "ZKV",
+    "0xa76eec79c4ef398f5562b3d2c2487098b6a286e3f88c291c7dec04b67e43c69e": "StakePool",
+    "0xad45ce72b5c8141d940450aa00ef6baf897d1f99fbbe2bdb9707d379b7b39f89": "StakeCraft",
+    "0xd64e79e11aeca8dc56b7475671ea99009cf3934a911de6066d456ae09f2bfe9c": "Latitude",
+    "0xee67a9101422688d6afbd46d498328206bff1d44055d28b5628398a5d364ec0e": "Silent",
+    "0xf1825a12a8dfa4b5cb598ede568fae7ec3765723ff0631261547c1060481b21a": "KiligLab",
+    "0x4896289002f0fac3fa4718ceb48dfff827ac414ef41361903074a716b94c8ad8": "TuDudes",
+    "0x5df8e29a32e475942ed31b2235955a89ddce8424be76d96f77310e7e256a5a08": "Pier Two",
+    "0x622b551720496902747c81a81dddd0f75fd9fa30800de3e3f65ba553b3bbfd5d": "walrus-main.dcentnetworks.nl",
+    "0x6280d1bc7f9909b1144cc408a602ed693905a98aa4aa169b6dbd669d12d481f9": "Nodz",
+    "0x72526f0deac44a5b0abfaeda12da7570d38814abf2ba0f92676c1a50aae18807": "Piconbello",
+    "0x7716b71bb107882d7625e488ce4685be5d9092216c9ccf45b886ded67636cae1": "TPT",
+    "0x7b50243c1771d2ca80c9a3b02ded016a33ec392864facb8656ffc03c96c69347": "SenseiNode",
+    "0x7c629e53773426f02b37d29a4817302343a8a2239c5c674e4b39d34abcc0743c": "Citadel.one",
+    "0x8b107e4443cabe0af981d55da4dcb0ea336530e0bc023717ebb5d0eeddb6c5d3": "CroutonDigital",
+    "0xae0603aebaf03e2dc64f372916f02cabaf23e5a57a56316ea90455ec41084c19": "HashedPotatoes",
+    "0xbf50bcd0befb824f2066cf9b73a20a8e328ae411c816b0b425453c82c0e7ff9c": "Winsnip",
+    "0xe2b5df873dbcddfea64dcd16f0b581e3b9893becf991649dacc9541895c898cb": "Interest Labs",
+    "0xeba0781d0568135bec544fe65a6dd1dfcf933200cf37c5d5cbb18ce9d86cc100": "Luganodes",
+    "0xfab702c995a525f5af228529451428d4356c814ffc33e3e74805fd5764aa5d5c": "Nelrann",
+    "0x69c4793731a971d5652e99cc34e9714e6ebb7a29576ac4469d13acdc722a0f15": "Bucket Protocol",
+    "0xbb94b3fed2374472b3ca80262bfc2ce04ed113b1ee6960518ef823c7ae5b496f": "Alchemy Validators",
+    "0xbce7970bd38759cc55e0264e7eb60323cdb142af71eb367cbe566fc88a8c9a9c": "Chirp Stake",
+    "0xe5cc25058895aeb7024ff044c17f4939f34f5c4df36744af1aae34e28a0510b5": "Suilend",
+    "0x28ba8193c22608c32aa21b1dcd732a6a926831e3c074a482e1c139005bec0c8a": "Typus Finance",
+    "0x298868c0219260012465c21933a552a776e5cb188113db209cf30d2d9228c176": "Astro-Stakers",
+    "0x4409ec5a149745d73a285d2a4f5f39a0e8bc4ca83ebf679855fdb508359bfa36": "walrus-node-mainnet.ankr.com",
+    "0x4ca61e030989eab0b5ea000d739a2aa20ece32fe8524d4ae7538eaa01003d59b": "Karrier One",
+    "0x5cbfc1e77fa59ce39a7351c825abd2d0270b6628cc82e2d5a385de571c99c9bd": "sentio",
+    "0x5f2665373d5f9350fdd11010174c543e61833dd2a6b43a2b1c3ac346a09a75ef": "Zero Services GmbH - EYL1",
+    "0x818c71a43853666a6a83894cd176ab3123bf284bfe0c750c3367697304da6e4f": "Solstice",
+    "0x906ce7797deeb617dff315d44b234b7726a0bbdc7a50f7666aa6b6410765e65b": "INF",
+    "0x929f9d267194955b5b0513fad2b4da850a912cd3aaf42f12726b600a69baf526": "NTT DOCOMO GLOBAL",
+    "0x95281ab49ebe717f7d2aeca9f595a587aa6adf9208ebc68b5b8c40195a941333": "Scallop",
+    "0x978522d9eb6577abf8302fd513cacf7734a0aa3e1dfbc0f92fbb12f15c8b78ea": "Proof Group",
+    "0x99ac55e31c121b9da1ede61a093be742d65e8fb53c0bff9bc0a2b8543d5ef5e6": "SZNS Solutions",
+    "0xa69906f52aea775862150e2a576ce29d190491f7e069e67a83c2ea0af3f80a05": "4EVERLAND",
+    "0xad8e48297749fe65cb910268a0b9a997f6690cc1311ad17aba6b4894d38cc78a": "Haedal",
+    "0xc4097968d210a86eceeafe180057d932f4f3fc6d0262f1a15f9a19f0dc906a5b": "THCloudAI",
+    "0xc6b8acfd21cfbb2193ae76e54e91dbbdd1e47a9d5fa00b459ab673a0c86c743f": "EquinoxDao",
+    "0xd2100cac83da24ecb2b5018fd3663bdcdac2484b8fbe61b8663036c18f1dff82": "Veera Browser"
+  },
+  "activity": [
+    {
+      "id": "0xdd90b6597ca843c5155c5f5db320bf7f8a65044ea4bd8c7331ecd4bc1e871264",
+      "end": 53,
+      "time": 1797835566156,
+      "extension": false,
+      "digest": "EzZyFYvPeTtoNyrgbSZCorr69DteARPkxevXWz7pB73c",
+      "sequence": 0
+    },
+    {
+      "id": "0x6be95915c204f5264048b4a277e6509a411251a881fd6d97ad2727f01183c226",
+      "end": 49,
+      "time": 1797835505285,
+      "extension": false,
+      "digest": "H3RVeoM1q8j32wFL5bdmDVYxFSDxXNRwsAEFyC75KZ2w",
+      "sequence": 0
+    },
+    {
+      "id": "0xfe78a3d8d56cdd7b20796ecb2a6139fe2a840cccb280d03190c8694395b6839e",
+      "end": 49,
+      "time": 1797835504570,
+      "extension": false,
+      "digest": "5intjKn2wqBUcfFRm7g5Dr1dx9XAu8Nor183S9xsV4jv",
+      "sequence": 0
+    },
+    {
+      "id": "0xc400da883ba5ea5c7bd20fde56fb1d81a63d1a3c89a0174e101a38fc59388a5a",
+      "end": 61,
+      "time": 1797835258491,
+      "extension": false,
+      "digest": "8sbBbRozStcRZPxA7QWF5BirHJufEvZ5i5mR5GDRDdfo",
+      "sequence": 0
+    },
+    {
+      "id": "0xfd017f100e759770e52a4c7b8f87929f6a4442997b44b74f199d13acf8e5084d",
+      "end": 61,
+      "time": 1797835258258,
+      "extension": false,
+      "digest": "GCTd5FVkeCFXGY5o4DxFdXcBUqugEwhx7cUjhk2pXuZb",
+      "sequence": 0
+    },
+    {
+      "id": "0x3b64fbed43eb4ff58e6149b2ae591f2ee30a8ae9bb89f9023dc47647893d0410",
+      "end": 61,
+      "time": 1797835200779,
+      "extension": false,
+      "digest": "DprcB4XD4HoHM9JxwDMLCfZJgvGGNoUTXmD771i7mx1k",
+      "sequence": 0
+    },
+    {
+      "id": "0xa04c75333401f5addce9f66b91a16eaa7b6fc054e80dbcfa85369ad63ddfa6d9",
+      "end": 61,
+      "time": 1797835199590,
+      "extension": false,
+      "digest": "6uWJnnMMBYXn83qUfYzSVNXHc6CAEGWK6pB94HiEzA2D",
+      "sequence": 0
+    },
+    {
+      "id": "0xfc2024c9c74a89652f2001b29360aea074dcef8aded526a88f4fc398a58ed157",
+      "end": 53,
+      "time": 1797834972219,
+      "extension": false,
+      "digest": "3VtaNsV6pUPrYrCNTD5yH2nyZoFFfHP7Vszqj2UF1vnR",
+      "sequence": 0
+    },
+    {
+      "id": "0xda1c94987b0876783886289025c507efafb64b67637f541e5ba5f778d243c73d",
+      "end": 98,
+      "time": 1797834566216,
+      "extension": false,
+      "digest": "4LXoqDEck7eHxAV3fiPviD16dbpK8XwAAPfY4zFz6tvu",
+      "sequence": 0
+    },
+    {
+      "id": "0xd517512bc6d63543f57bace7ddd5ec87ab5b945469c2e2a4378a2839515a84e6",
+      "end": 98,
+      "time": 1797834548782,
+      "extension": false,
+      "digest": "6ydsqtufR1b8n7USFTWqKUFLpzhKediRapxoS7CJ6e7n",
+      "sequence": 0
+    },
+    {
+      "id": "0x8584319e2cbfeb697c2df683f67a066d23c45d043e378c6bad1ad60deba41aed",
+      "end": 98,
+      "time": 1797834525077,
+      "extension": false,
+      "digest": "7YyhfUGrQzNuK1UYsrL3UfbV8rzSV5QJrmCNCceJ3ei4",
+      "sequence": 0
+    },
+    {
+      "id": "0x0b5f174e31a68dfb50e15b5c82c3b13983ca312d18b56632e7ad062379c7db07",
+      "end": 53,
+      "time": 1797834366633,
+      "extension": false,
+      "digest": "8ZUotex7RQpcjU84xAnUDHQP9kHCCvKDGduSk5T8vZaY",
+      "sequence": 0
+    }
+  ],
+  "updates": {
+    "items": [
+      {
+        "source": "Protocol",
+        "time": 1797356501000,
+        "title": "Walrus Mainnet v1.62.0",
+        "url": "https://github.com/MystenLabs/walrus/releases/tag/mainnet-v1.62.0"
+      },
+      {
+        "source": "Protocol",
+        "time": 1796840570000,
+        "title": "Walrus Mainnet v1.61.0",
+        "url": "https://github.com/MystenLabs/walrus/releases/tag/mainnet-v1.61.0"
+      },
+      {
+        "source": "Protocol",
+        "time": 1794422667000,
+        "title": "Walrus Mainnet v1.60.2",
+        "url": "https://github.com/MystenLabs/walrus/releases/tag/mainnet-v1.60.2"
+      },
+      {
+        "source": "Blog",
+        "title": "What Is Data Verifiability?",
+        "url": "https://walrus.xyz/blog/what-is-data-verifiability/",
+        "time": 1793818418000
+      },
+      {
+        "source": "Protocol",
+        "time": 1793208593000,
+        "title": "Walrus Mainnet v1.59.0",
+        "url": "https://github.com/MystenLabs/walrus/releases/tag/mainnet-v1.59.0"
+      },
+      {
+        "source": "Blog",
+        "title": "Perceptron Migrates 800,000-Node Intelligence Network to Walrus",
+        "url": "https://walrus.xyz/blog/perceptron-walrus-verifiable-data-provenance/",
+        "time": 1792677493000
+      },
+      {
+        "source": "Sites",
+        "time": 1792590602000,
+        "title": "Walrus Sites v2.12.2",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.12.2"
+      },
+      {
+        "source": "Sites",
+        "time": 1792584017000,
+        "title": "Walrus Sites v2.12.1",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.12.1"
+      },
+      {
+        "source": "Protocol",
+        "time": 1791998014000,
+        "title": "Walrus Mainnet v1.58.1",
+        "url": "https://github.com/MystenLabs/walrus/releases/tag/mainnet-v1.58.1"
+      },
+      {
+        "source": "Blog",
+        "title": "Introducing Walrus Console",
+        "url": "https://walrus.xyz/blog/introducing-walrus-console/",
+        "time": 1791355719000
+      },
+      {
+        "source": "Blog",
+        "title": "Matterhorn and Walrus Bring Persistent Memory to AI-Assisted Blockchain Workflows",
+        "url": "https://walrus.xyz/blog/matterhorn-walrus-persistent-memory-ai-workflows/",
+        "time": 1790784020000
+      },
+      {
+        "source": "Blog",
+        "title": "Carry: Verifiable Agent Answers, Built on Walrus Memory",
+        "url": "https://walrus.xyz/blog/carry-verifiable-agent-answers-built-on-walrus-memory/",
+        "time": 1790090875000
+      },
+      {
+        "source": "Blog",
+        "title": "Kraterion: S3 Storage You Actually Own, Built on Walrus",
+        "url": "https://walrus.xyz/blog/kraterion-s3-storage-you-own-built-on-walrus-verifiable-agent-runtime/",
+        "time": 1789569108000
+      },
+      {
+        "source": "Blog",
+        "title": "Deploy by Suize: How an Agent Ships a Walrus Website End to End",
+        "url": "https://walrus.xyz/blog/suize-agent-ships-walrus-website/",
+        "time": 1788890556000
+      },
+      {
+        "source": "Blog",
+        "title": "Where to Store AI Agent Data?",
+        "url": "https://walrus.xyz/blog/where-to-store-ai-agent-data/",
+        "time": 1788431899000
+      },
+      {
+        "source": "Blog",
+        "title": "Blockticity Brings $7.7B in Authenticated Trade Records to Walrus",
+        "url": "https://walrus.xyz/blog/blockticity-brings-7b-in-authenticated-trade-records-to-walrus-verifiable-data-platform/",
+        "time": 1788271114000
+      },
+      {
+        "source": "Blog",
+        "title": "What Is Context Engineering?",
+        "url": "https://walrus.xyz/blog/what-is-context-engineering/",
+        "time": 1787657291000
+      },
+      {
+        "source": "Blog",
+        "title": "How Do AI Agents Learn From Past Interactions?",
+        "url": "https://walrus.xyz/blog/how-do-ai-agents-learn-from-past-interactions/",
+        "time": 1787052749000
+      },
+      {
+        "source": "Blog",
+        "title": "How Do AI Agents Store Long-Term Memory?",
+        "url": "https://walrus.xyz/blog/how-do-ai-agents-store-long-term-memory/",
+        "time": 1786629316000
+      },
+      {
+        "source": "Blog",
+        "title": "Why do AI agents lose memory between sessions?",
+        "url": "https://walrus.xyz/blog/why-do-ai-agents-lose-memory-between-sessions/",
+        "time": 1786465731000
+      },
+      {
+        "source": "Blog",
+        "title": "How to Give Claude Code Memory That Follows You Across Tools?",
+        "url": "https://walrus.xyz/blog/how-to-add-portable-memory-to-claude-code-and-codex-with-walrus-memory/",
+        "time": 1786095420000
+      },
+      {
+        "source": "Blog",
+        "title": "Astros and Walrus to Introduce Open Standard for Agentic Trading",
+        "url": "https://walrus.xyz/blog/astros-and-walrus-to-introduce-open-standard-for-agentic-trading/",
+        "time": 1786021331000
+      },
+      {
+        "source": "Sites",
+        "time": 1783681167000,
+        "title": "Walrus Sites v2.12.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.12.0"
+      },
+      {
+        "source": "Sites",
+        "time": 1783345486000,
+        "title": "Walrus Sites v2.11.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.11.0"
+      },
+      {
+        "source": "Blog",
+        "title": "Agentic Memory Debt: Why Your Agents Keep Accumulating It",
+        "url": "https://walrus.xyz/blog/what-is-agentic-memory-debt-and-why-your-agents-keep-accumulating-it-verifiable-portable/",
+        "time": 1782999858000
+      },
+      {
+        "source": "Blog",
+        "title": "Bringing Walrus to the IPFS Ecosystem Through Lighthouse",
+        "url": "https://walrus.xyz/blog/bringing-walrus-to-the-ipfs-ecosystem-through-lighthouse/",
+        "time": 1782838422000
+      },
+      {
+        "source": "Sites",
+        "time": 1780587328000,
+        "title": "Walrus Sites v2.10.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.10.0"
+      },
+      {
+        "source": "Blog",
+        "title": "Take Your Agent’s Memory Anywhere: Introducing Walrus Memory",
+        "url": "https://walrus.xyz/blog/take-your-agents-memory-anywhere-introducing-walrus-memory/",
+        "time": 1780506089000
+      },
+      {
+        "source": "Sites",
+        "time": 1779374840000,
+        "title": "Walrus Sites v2.9.2",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.9.2"
+      },
+      {
+        "source": "Blog",
+        "title": "Announcing Predictable Pricing in USD on Walrus",
+        "url": "https://walrus.xyz/blog/announcing-predictable-pricing-in-usd-on-walrus/",
+        "time": 1778691624000
+      },
+      {
+        "source": "Blog",
+        "title": "Getting Started with iWalrusSDK: Store and Retrieve Data on Walrus from iOS and macOS",
+        "url": "https://walrus.xyz/blog/iwalrussdk-store-and-retrieve-data/",
+        "time": 1778267659000
+      },
+      {
+        "source": "Sites",
+        "time": 1778169480000,
+        "title": "Walrus Sites v2.9.1",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.9.1"
+      },
+      {
+        "source": "Sites",
+        "time": 1776945793000,
+        "title": "Walrus Sites v2.9.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.9.0"
+      },
+      {
+        "source": "Sites",
+        "time": 1775134927000,
+        "title": "Walrus Sites v2.8.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.8.0"
+      },
+      {
+        "source": "Sites",
+        "time": 1773326314000,
+        "title": "Walrus Sites v2.7.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.7.0"
+      },
+      {
+        "source": "Sites",
+        "time": 1772144074000,
+        "title": "Walrus Sites v2.6.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.6.0"
+      },
+      {
+        "source": "Sites",
+        "time": 1770639587000,
+        "title": "Walrus Sites v2.4.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.4.0"
+      },
+      {
+        "source": "Sites",
+        "time": 1769698290000,
+        "title": "Walrus Sites v2.3.1",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.3.1"
+      },
+      {
+        "source": "Sites",
+        "time": 1769441924000,
+        "title": "Walrus Sites v2.3.0",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.3.0"
+      },
+      {
+        "source": "Sites",
+        "time": 1768401983000,
+        "title": "Walrus Sites v2.2.1",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.2.1"
+      },
+      {
+        "source": "Sites",
+        "time": 1765882016000,
+        "title": "Walrus Sites v2.1.2",
+        "url": "https://github.com/MystenLabs/walrus-sites/releases/tag/mainnet-v2.1.2"
+      }
+    ],
+    "checked": {
+      "Blog": 1797835590584,
+      "Protocol": 1797835590584,
+      "Sites": 1797835590584
+    },
+    "unavailable": []
+  }
+}

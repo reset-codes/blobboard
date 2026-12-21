@@ -1,0 +1,7 @@
+{
+  "site_name": "Blobboard",
+  "metadata": {
+    "description": "Explore Walrus storage, inspect blobs and sites, and track upcoming renewals.",
+    "project_url": "https://github.com/reset-codes/blobboard"
+  }
+}
