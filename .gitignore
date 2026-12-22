@@ -49,5 +49,6 @@ dist-ssr
 !/README.md
 !/CONTRIBUTING.md
 !/docs/data.md
+!/.github/CODE_OF_CONDUCT.md
 !/.github/SECURITY.md
 !/.github/pull_request_template.md

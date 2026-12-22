@@ -6,7 +6,7 @@ Looking for a first contribution? Reproduce a stale reading, improve a chart for
 
 Search [existing issues](https://github.com/reset-codes/blobboard/issues) or [open a report](https://github.com/reset-codes/blobboard/issues/new/choose). For a number that looks wrong, include the unit, time in UTC, and checkpoint from [Network → Sources](https://blobboard.wal.app/#network/sources). Mention whether the section showed **Live** or **Saved**.
 
-Use the public `blobboard.sui` example where possible. Remove identifying labels and private information from screenshots and logs. [Report security issues privately](.github/SECURITY.md).
+Use the public `blobboard.sui` example where possible. Remove identifying labels and private information from screenshots and logs. Follow the [code of conduct](.github/CODE_OF_CONDUCT.md) when discussing a report or reviewing a change. [Report security issues privately](.github/SECURITY.md).
 
 ## Make a change
 
