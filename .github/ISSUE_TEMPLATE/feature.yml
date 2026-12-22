@@ -1,0 +1,23 @@
+name: Suggest an improvement
+description: Describe a task that could be easier in Blobboard.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and where you get stuck. Use public or made-up examples.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a useful result look like?
+      description: A sample metric, export, or interaction can help illustrate the idea.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public data source or reference
+      description: If you have one, share a link that works without access credentials.

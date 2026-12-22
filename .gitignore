@@ -28,14 +28,26 @@ dist-ssr
 *.bak
 *~
 
-# Local Worker cache
+# Local configuration and Worker cache
 .wrangler/
 .env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.keystore
 
 # Local release files
 /output/
 
-# Local notes
+# Keep local notes private. Only the published guides and templates belong in Git.
 *.[mM][dD]
 *.[mM][dD][xX]
-*.markdown
+*.[mM][aA][rR][kK][dD][oO][wW][nN]
+!/README.md
+!/CONTRIBUTING.md
+!/docs/data.md
+!/.github/SECURITY.md
+!/.github/pull_request_template.md

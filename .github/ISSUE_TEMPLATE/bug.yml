@@ -1,0 +1,28 @@
+name: Report a bug or incorrect reading
+description: Show where the dashboard, site audit, or feed cache gave an unexpected result.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use public examples such as `blobboard.sui` and remove private information from logs or screenshots.
+        [Report a security issue privately](https://github.com/reset-codes/blobboard/security/advisories/new).
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Include what you expected to see instead. For metric discrepancies supply both values and units.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the page or command, steps, and browser or Node.js version if known.
+    validations:
+      required: true
+  - type: input
+    id: observation
+    attributes:
+      label: Checkpoint and time
+      description: For network data, copy the checkpoint from Network → Sources. Include the UTC time and whether the reading was Live or Saved.
